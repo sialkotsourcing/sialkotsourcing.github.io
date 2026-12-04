@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sialkotsourcing.github.io/sitemap.xml
